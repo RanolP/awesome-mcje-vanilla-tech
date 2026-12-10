@@ -108,6 +108,7 @@ You may also want to see [lolgeny/awesome-mcc](https://github.com/lolgeny/awesom
 - [misode/vscode-nbt](https://github.com/misode/vscode-nbt) - VSCode extension to view Minecraft NBT files. For structure files, this shows a 3D block view.
 - [Amulet-Team/Amulet-Map-Editor](https://github.com/Amulet-Team/Amulet-Map-Editor) -  A new Minecraft world editor and converter that supports all versions since Java 1.12 and Bedrock 1.7. Actually, it is a spiritual successor of MCEdit and its unified version.
 - [MCStacker](https://mcstacker.net/) - Various command generator.
+- [Give Command Generator](https://www.gameserverkings.com/tools/minecraft/give-command-generator/) - Browser tool for building vanilla `/give` commands.
 - [Minecraft Heads](https://minecraft-heads.com/) - A collection of decorative head textures.
 - [Tellraw Generator for Minecraft](https://www.minecraftjson.com/) - Not only generates the tellraw but also generates the other JSON text related commands.
 - [Minecraft Statue Generator 1.17+](https://raketenben.github.io/statue-generator/) - Creating a statue of a player with a lot of Armor Stands. Do not use any resource-pack at all.
